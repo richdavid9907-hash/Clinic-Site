@@ -1,4 +1,5 @@
-import React,{useState} from 'react';\nimport {motion} from 'framer-motion';
+import React,{useState} from 'react';
+import {motion} from 'framer-motion';
 import {ArrowUpRight,ArrowRight,HeartPulse,ShieldCheck,Stethoscope,Microscope,CalendarDays,Clock3,UserRoundCheck,HeartHandshake,Building2,Sparkles} from 'lucide-react';
 import {Link} from 'react-router-dom';
 import {services,doctors,testimonials} from '../data';
